@@ -1,0 +1,13 @@
+DADOS DE CARACTERIZAÇÃO - TRANSISTOR GAA 2NM
+--------------------------------------------
+Pesquisador Responsável: Luiz Tiago Wilcke
+Configuração: Geometria Cilíndrica (Nanowire) | L_ch=2nm | Dr=3nm
+Material do Canal: Si | Camada de Gate: HfO2 (EOT=0.5nm)
+
+PARÂMETROS EXTRAÍDOS:
+Corrente de Estado Ligado (Ion): 2.6416e-16 A
+Corrente de Vazamento (Ioff):   3.0139e-16 A
+Razão de Comutação Ion/Ioff:    8.76e-01
+Transcondutância Máxima (gm):   -4.9833e-17 S
+
+NOTA TÉCNICA: Os cálculos foram realizados via formalismo NEGF com inclusão da densidade de carga G< autoconsistente.
